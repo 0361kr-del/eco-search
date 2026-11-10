@@ -5,15 +5,15 @@ import vm from 'node:vm';
 import {searchItems,weightedOrder} from '../public/js/search.js';
 import {sanitize,loadArticles} from '../public/js/api.js';
 const data=JSON.parse(fs.readFileSync(new URL('../public/data/fallback.json',import.meta.url)));
-test('public dataset: 130 unique articles and only allowed fields',()=>{assert.equal(data.items.length,130);assert.equal(new Set(data.items.map(x=>x.id)).size,130);for(const item of data.items)assert.deepEqual(Object.keys(item).sort(),['id','title','summary','content','source','author','date','image','type','tags','keywords','feedWeight'].sort());});
+test('public dataset: 50 unique articles and only allowed fields',()=>{assert.equal(data.items.length,50);assert.equal(new Set(data.items.map(x=>x.id)).size,50);for(const item of data.items)assert.deepEqual(Object.keys(item).sort(),['id','title','summary','content','source','author','date','image','type','tags','keywords','feedWeight'].sort());});
 test('search normalization, zero match, exact title and multiple-term ranking',()=>{
- assert.deepEqual(searchItems(data.items,'  전자석  '),searchItems(data.items,'전자석'));
+ assert.deepEqual(searchItems(data.items,'  자원  '),searchItems(data.items,'자원'));
  assert.equal(searchItems(data.items,'없는검색어123').length,0);
  assert.equal(searchItems(data.items,data.items[0].title)[0].id,data.items[0].id);
- assert.ok(searchItems(data.items,'전자석').length>0);
- assert.ok(searchItems(data.items,'전기절약').length>0);
- assert.ok(searchItems(data.items,'전기안전').length>0);
- assert.ok(searchItems(data.items,'기중기').length>0);
+ assert.ok(searchItems(data.items,'자원').length>0);
+ assert.ok(searchItems(data.items,'물부족').length>0);
+ assert.ok(searchItems(data.items,'매장량').length>0);
+ assert.ok(searchItems(data.items,'철광석').length>0);
  assert.ok(data.items.every(item=>item.content.length>=240));
  const base={summary:'',tags:[],keywords:[]};
  assert.deepEqual(searchItems([{...base,id:'b',title:'산호'},{...base,id:'a',title:'산호 바다'}],'산호 바다').map(x=>x.id),['a','b']);
@@ -21,7 +21,7 @@ test('search normalization, zero match, exact title and multiple-term ranking',(
 });
 test('weighted sampling has no repeats and favors higher weights',()=>{
  let seed=13;const random=()=>((seed=(seed*1664525+1013904223)>>>0)/4294967296);
- assert.equal(new Set(weightedOrder(data.items,random).map(x=>x.id)).size,130);
+ assert.equal(new Set(weightedOrder(data.items,random).map(x=>x.id)).size,50);
  let wins=0;for(let i=0;i<2000;i++)if(weightedOrder([{id:'high',feedWeight:10},{id:'low',feedWeight:1}],random)[0].id==='high')wins++;
  assert.ok(wins>1700&&wins<1900);
 });
@@ -57,15 +57,13 @@ test('client fallback, strict errors and timeout',async()=>{
  }finally{globalThis.fetch=original;}
 });
 
-test('electricity collection has complete groups, substantial unique content and searchable tags',()=>{
- for(const [prefix,count] of [['magnet',30],['efficiency',50],['safety',50]])assert.equal(data.items.filter(x=>x.id.startsWith(prefix+'-')).length,count);
- assert.equal(new Set(data.items.map(x=>x.title)).size,130);
- assert.equal(new Set(data.items.map(x=>x.content)).size,130);
- for(const x of data.items){assert.equal(x.content.split('\n\n').length,3);assert.ok(x.content.length>=300);assert.ok(x.tags.length>=6);assert.equal(x.source,'NAMSAN 수업용 설명문');}
- for(const [query,id] of [['전자석 기중기','magnet-001'],['공기펌프','magnet-029'],['LED','efficiency-001'],['감전사고','safety-047']])assert.ok(searchItems(data.items,query).some(x=>x.id===id),query);
- const ids=q=>searchItems(data.items,q).map(x=>x.id);
- assert.equal(searchItems(data.items,'전기 안전').filter(x=>x.id.startsWith('safety-')).length,50);
- assert.equal(searchItems(data.items,'전기안전').filter(x=>x.id.startsWith('safety-')).length,50);
- assert.deepEqual(ids('#전기절약'),ids('전기절약'));
- for(const [query,prefix,count] of [['전자석의 활용','magnet',30],['전기의 효율적 사용','efficiency',50],['전기의 안전한 사용','safety',50]])assert.equal(searchItems(data.items,query).filter(x=>x.id.startsWith(prefix+'-')).length,count);
+test('resource unit has 50 sourced articles, 19 resources and discoverable synonyms',()=>{
+ assert.equal(new Set(data.items.map(x=>x.title)).size,50);
+ assert.equal(new Set(data.items.map(x=>x.content)).size,50);
+ const counts={'철':4,'구리':4,'석유':4,'석탄':3,'물':6,'나무':4,'리튬':3,'니켈':2,'코발트':2,'흑연':2,'희토류':2,'인':2,'칼륨':2,'알루미늄':2,'헬륨':2,'은':2,'모래':2,'천연가스':1,'토양':1};
+ for(const [tag,count]of Object.entries(counts))assert.equal(data.items.filter(x=>x.tags.includes(tag)).length,count,tag);
+ for(const x of data.items){const body=x.content.split('\n\n참고 자료:')[0];assert.equal(body.split('\n\n').length,3);assert.ok(body.length>=350);assert.ok(x.content.includes('https://'));assert.ok(x.content.includes(x.date));assert.ok(x.source.includes('자료 재구성'));assert.ok(x.tags.length>=6);assert.ok(!x.content.includes('teacherCategory'));}
+ for(const [query,id]of [['철광석','resource-001'],['구리','resource-005'],['원유','resource-009'],['물부족','resource-016'],['목재','resource-022'],['배터리원료','resource-026'],['인광석','resource-037'],['도시가스','resource-049']])assert.ok(searchItems(data.items,query).some(x=>x.id===id),query);
+ assert.equal(searchItems(data.items,'자원부족').length,50);
+ assert.deepEqual(searchItems(data.items,'#자원부족'),searchItems(data.items,'자원부족'));
 });
