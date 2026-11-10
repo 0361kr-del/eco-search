@@ -5,7 +5,7 @@ import vm from 'node:vm';
 import {searchItems,weightedOrder} from '../public/js/search.js';
 import {sanitize,loadArticles} from '../public/js/api.js';
 const data=JSON.parse(fs.readFileSync(new URL('../public/data/fallback.json',import.meta.url)));
-test('public dataset: 50 unique articles and only allowed fields',()=>{assert.equal(data.items.length,50);assert.equal(new Set(data.items.map(x=>x.id)).size,50);for(const item of data.items)assert.deepEqual(Object.keys(item).sort(),['id','title','summary','content','source','author','date','image','type','tags','keywords','feedWeight'].sort());});
+test('public dataset: 100 unique articles and only allowed fields',()=>{assert.equal(data.items.length,100);assert.equal(new Set(data.items.map(x=>x.id)).size,100);for(const item of data.items)assert.deepEqual(Object.keys(item).sort(),['id','title','summary','content','source','author','date','image','type','tags','keywords','feedWeight'].sort());});
 test('search normalization, zero match, exact title and multiple-term ranking',()=>{
  assert.deepEqual(searchItems(data.items,'  자원  '),searchItems(data.items,'자원'));
  assert.equal(searchItems(data.items,'없는검색어123').length,0);
@@ -21,7 +21,7 @@ test('search normalization, zero match, exact title and multiple-term ranking',(
 });
 test('weighted sampling has no repeats and favors higher weights',()=>{
  let seed=13;const random=()=>((seed=(seed*1664525+1013904223)>>>0)/4294967296);
- assert.equal(new Set(weightedOrder(data.items,random).map(x=>x.id)).size,50);
+ assert.equal(new Set(weightedOrder(data.items,random).map(x=>x.id)).size,100);
  let wins=0;for(let i=0;i<2000;i++)if(weightedOrder([{id:'high',feedWeight:10},{id:'low',feedWeight:1}],random)[0].id==='high')wins++;
  assert.ok(wins>1700&&wins<1900);
 });
@@ -57,13 +57,22 @@ test('client fallback, strict errors and timeout',async()=>{
  }finally{globalThis.fetch=original;}
 });
 
-test('resource unit has 50 sourced articles, 19 resources and discoverable synonyms',()=>{
- assert.equal(new Set(data.items.map(x=>x.title)).size,50);
- assert.equal(new Set(data.items.map(x=>x.content)).size,50);
- const counts={'철':4,'구리':4,'석유':4,'석탄':3,'물':6,'나무':4,'리튬':3,'니켈':2,'코발트':2,'흑연':2,'희토류':2,'인':2,'칼륨':2,'알루미늄':2,'헬륨':2,'은':2,'모래':2,'천연가스':1,'토양':1};
- for(const [tag,count]of Object.entries(counts))assert.equal(data.items.filter(x=>x.tags.includes(tag)).length,count,tag);
- for(const x of data.items){const body=x.content.split('\n\n참고 자료:')[0];assert.equal(body.split('\n\n').length,3);assert.ok(body.length>=350);assert.ok(x.content.includes('https://'));assert.ok(x.content.includes(x.date));assert.ok(x.source.includes('자료 재구성'));assert.ok(x.tags.length>=6);assert.ok(!x.content.includes('teacherCategory'));}
+test('resource unit has 100 sourced articles and discoverable quantitative evidence',()=>{
+ assert.equal(new Set(data.items.map(x=>x.title)).size,100);
+ assert.equal(new Set(data.items.map(x=>x.content)).size,100);
+ for(const tag of ['철','구리','석유','석탄','물','나무','리튬','니켈','코발트','흑연','희토류','인','칼륨','알루미늄','헬륨','은','모래','천연가스','토양','금','아연','주석','납','망간','텅스텐'])assert.ok(data.items.some(x=>x.tags.includes(tag)),tag);
+ for(const x of data.items){const body=x.content.split('\n\n참고 자료:')[0];assert.equal(body.split('\n\n').length,3);assert.ok(body.length>=350);assert.ok(x.content.includes('https://'));assert.ok(x.date ? x.content.includes(x.date) : x.content.includes('발표·갱신일: 표시 없음'));assert.ok(x.source.includes('자료 재구성'));assert.ok(x.tags.length>=6);assert.ok(!x.content.includes('teacherCategory'));}
  for(const [query,id]of [['철광석','resource-001'],['구리','resource-005'],['원유','resource-009'],['물부족','resource-016'],['목재','resource-022'],['배터리원료','resource-026'],['인광석','resource-037'],['도시가스','resource-049']])assert.ok(searchItems(data.items,query).some(x=>x.id===id),query);
- assert.equal(searchItems(data.items,'자원부족').length,50);
+ assert.equal(searchItems(data.items,'자원부족').length,100);
  assert.deepEqual(searchItems(data.items,'#자원부족'),searchItems(data.items,'자원부족'));
+});
+
+test('new evidence preserves conditions, units and missing publication dates',()=>{
+ const byId=Object.fromEntries(data.items.map(x=>[x.id,x]));
+ for(const id of ['051','053','057','059','061','062','063','066','069','071','073','075','077','078','079','081','083','085']){const body=byId['resource-'+id].content.split('참고 자료:')[0];assert.match(body,/조건|고정|가정|놓은|않는다는/);assert.match(body,/아니|않|확정/);}
+ assert.match(byId['resource-055'].content,/미국 생산량이 빠져/);
+ assert.match(byId['resource-068'].content,/자료를 제시할 수 없/);
+ assert.equal(byId['resource-089'].date,'');assert.equal(byId['resource-090'].date,'');
+ assert.match(byId['resource-100'].content,/2026년 11월 1일/);
+ assert.equal(searchItems(data.items,'자원의 유한성').length,100);
 });
