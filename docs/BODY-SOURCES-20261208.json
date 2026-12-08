@@ -1,0 +1,450 @@
+{
+  "dyspepsia": {
+    "title": "Indigestion (Dyspepsia)",
+    "publisher": "미국 국립당뇨병·소화기·콩팥질환연구소(NIDDK)",
+    "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/indigestion-dyspepsia/all-content",
+    "originalDate": "최종 검토: March 2025",
+    "checkedAt": "2026-12-08"
+  },
+  "kdyspepsia": {
+    "title": "소화불량",
+    "publisher": "질병관리청 국가건강정보포털",
+    "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6887",
+    "originalDate": "갱신: 2026-09-28",
+    "checkedAt": "2026-12-08"
+  },
+  "reflux": {
+    "title": "Acid Reflux (GER & GERD) in Children",
+    "publisher": "미국 국립당뇨병·소화기·콩팥질환연구소(NIDDK)",
+    "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-children/all-content",
+    "originalDate": "최종 검토: November 2020",
+    "checkedAt": "2026-12-08"
+  },
+  "caries": {
+    "title": "Tooth Decay",
+    "publisher": "미국 국립치과·두개안면연구소(NIDCR)",
+    "url": "https://www.nidcr.nih.gov/health-info/tooth-decay",
+    "originalDate": "최종 검토: September 2025",
+    "checkedAt": "2026-12-08"
+  },
+  "constipation": {
+    "title": "Constipation in Children",
+    "publisher": "미국 국립당뇨병·소화기·콩팥질환연구소(NIDDK)",
+    "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/constipation-children/all-content",
+    "originalDate": "최종 검토: May 2018",
+    "checkedAt": "2026-12-08"
+  },
+  "gastro": {
+    "title": "Viral Gastroenteritis",
+    "publisher": "미국 국립당뇨병·소화기·콩팥질환연구소(NIDDK)",
+    "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/viral-gastroenteritis/all-content",
+    "originalDate": "최종 검토: May 2018",
+    "checkedAt": "2026-12-08"
+  },
+  "norovirus": {
+    "title": "How to Prevent Norovirus",
+    "publisher": "미국 질병통제예방센터(CDC)",
+    "url": "https://www.cdc.gov/norovirus/prevention/index.html",
+    "originalDate": "페이지 표시일: January 13, 2025",
+    "checkedAt": "2026-12-08"
+  },
+  "food": {
+    "title": "Food Poisoning",
+    "publisher": "미국 국립당뇨병·소화기·콩팥질환연구소(NIDDK)",
+    "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/food-poisoning/all-content",
+    "originalDate": "최종 검토: June 2019",
+    "checkedAt": "2026-12-08"
+  },
+  "foodsafe": {
+    "title": "Preventing Food Poisoning",
+    "publisher": "미국 질병통제예방센터(CDC)",
+    "url": "https://www.cdc.gov/food-safety/prevention/index.html",
+    "originalDate": "페이지 표시일: Nov. 24, 2025",
+    "checkedAt": "2026-12-08"
+  },
+  "ulcer": {
+    "title": "Peptic Ulcers",
+    "publisher": "미국 국립당뇨병·소화기·콩팥질환연구소(NIDDK)",
+    "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/peptic-ulcers-stomach-ulcers/all-content",
+    "originalDate": "최종 검토: September 2022",
+    "checkedAt": "2026-12-08"
+  },
+  "appendix": {
+    "title": "Appendicitis",
+    "publisher": "미국 국립당뇨병·소화기·콩팥질환연구소(NIDDK)",
+    "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/appendicitis/all-content",
+    "originalDate": "최종 검토: July 2021",
+    "checkedAt": "2026-12-08"
+  },
+  "ibs": {
+    "title": "Irritable Bowel Syndrome in Children",
+    "publisher": "미국 국립당뇨병·소화기·콩팥질환연구소(NIDDK)",
+    "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/irritable-bowel-syndrome-children/all-content",
+    "originalDate": "최종 검토: November 2019",
+    "checkedAt": "2026-12-08"
+  },
+  "hepa": {
+    "title": "Hepatitis A Basics",
+    "publisher": "미국 질병통제예방센터(CDC)",
+    "url": "https://www.cdc.gov/hepatitis-a/about/index.html",
+    "originalDate": "페이지 표시일: Oct. 27, 2026",
+    "checkedAt": "2026-12-08"
+  },
+  "bp": {
+    "title": "High Blood Pressure",
+    "publisher": "미국 국립심장·폐·혈액연구소(NHLBI)",
+    "url": "https://www.nhlbi.nih.gov/health/high-blood-pressure",
+    "originalDate": "갱신: April 25, 2024",
+    "checkedAt": "2026-12-08"
+  },
+  "heartliving": {
+    "title": "Heart-Healthy Living: For Children",
+    "publisher": "미국 국립심장·폐·혈액연구소(NHLBI)",
+    "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/children",
+    "originalDate": "갱신: August 01, 2025",
+    "checkedAt": "2026-12-08"
+  },
+  "bpdiagnosis": {
+    "title": "High Blood Pressure: Diagnosis",
+    "publisher": "미국 국립심장·폐·혈액연구소(NHLBI)",
+    "url": "https://www.nhlbi.nih.gov/health/high-blood-pressure/diagnosis",
+    "originalDate": "갱신: June 26, 2025",
+    "checkedAt": "2026-12-08"
+  },
+  "athero": {
+    "title": "Atherosclerosis",
+    "publisher": "미국 국립심장·폐·혈액연구소(NHLBI)",
+    "url": "https://www.nhlbi.nih.gov/health/atherosclerosis",
+    "originalDate": "갱신: October 28, 2024",
+    "checkedAt": "2026-12-08"
+  },
+  "athprevent": {
+    "title": "Atherosclerosis: Prevention",
+    "publisher": "미국 국립심장·폐·혈액연구소(NHLBI)",
+    "url": "https://www.nhlbi.nih.gov/health/atherosclerosis/prevention",
+    "originalDate": "갱신: October 28, 2024",
+    "checkedAt": "2026-12-08"
+  },
+  "coronary": {
+    "title": "Coronary Heart Disease",
+    "publisher": "미국 국립심장·폐·혈액연구소(NHLBI)",
+    "url": "https://www.nhlbi.nih.gov/health/coronary-heart-disease",
+    "originalDate": "갱신: December 27, 2024",
+    "checkedAt": "2026-12-08"
+  },
+  "coronarysymptoms": {
+    "title": "Coronary Heart Disease: Symptoms",
+    "publisher": "미국 국립심장·폐·혈액연구소(NHLBI)",
+    "url": "https://www.nhlbi.nih.gov/health/coronary-heart-disease/symptoms",
+    "originalDate": "갱신: December 27, 2024",
+    "checkedAt": "2026-12-08"
+  },
+  "stroke": {
+    "title": "Stroke",
+    "publisher": "미국 국립심장·폐·혈액연구소(NHLBI)",
+    "url": "https://www.nhlbi.nih.gov/health/stroke",
+    "originalDate": "갱신: May 26, 2023",
+    "checkedAt": "2026-12-08"
+  },
+  "rhythm": {
+    "title": "Arrhythmias",
+    "publisher": "미국 국립심장·폐·혈액연구소(NHLBI)",
+    "url": "https://www.nhlbi.nih.gov/health/arrhythmias",
+    "originalDate": "갱신: March 24, 2022",
+    "checkedAt": "2026-12-08"
+  },
+  "rhythmcauses": {
+    "title": "Arrhythmias: Causes and Triggers",
+    "publisher": "미국 국립심장·폐·혈액연구소(NHLBI)",
+    "url": "https://www.nhlbi.nih.gov/health/arrhythmias/causes",
+    "originalDate": "갱신: March 24, 2022",
+    "checkedAt": "2026-12-08"
+  },
+  "failure": {
+    "title": "Heart Failure",
+    "publisher": "미국 국립심장·폐·혈액연구소(NHLBI)",
+    "url": "https://www.nhlbi.nih.gov/health/heart-failure",
+    "originalDate": "갱신: March 24, 2022",
+    "checkedAt": "2026-12-08"
+  },
+  "congenital": {
+    "title": "Congenital Heart Defects",
+    "publisher": "미국 국립심장·폐·혈액연구소(NHLBI)",
+    "url": "https://www.nhlbi.nih.gov/health/congenital-heart-defects",
+    "originalDate": "갱신: March 24, 2022",
+    "checkedAt": "2026-12-08"
+  },
+  "congenitalsymptoms": {
+    "title": "Congenital Heart Defects: Symptoms",
+    "publisher": "미국 국립심장·폐·혈액연구소(NHLBI)",
+    "url": "https://www.nhlbi.nih.gov/health/congenital-heart-defects/symptoms",
+    "originalDate": "갱신: March 24, 2022",
+    "checkedAt": "2026-12-08"
+  },
+  "anemia": {
+    "title": "Iron-Deficiency Anemia",
+    "publisher": "미국 국립심장·폐·혈액연구소(NHLBI)",
+    "url": "https://www.nhlbi.nih.gov/health/anemia/iron-deficiency-anemia",
+    "originalDate": "갱신: March 24, 2022",
+    "checkedAt": "2026-12-08"
+  },
+  "clot": {
+    "title": "Venous Thromboembolism",
+    "publisher": "미국 국립심장·폐·혈액연구소(NHLBI)",
+    "url": "https://www.nhlbi.nih.gov/health/venous-thromboembolism",
+    "originalDate": "갱신: September 19, 2022",
+    "checkedAt": "2026-12-08"
+  },
+  "clotprevent": {
+    "title": "Preventing Blood Clots",
+    "publisher": "미국 국립심장·폐·혈액연구소(NHLBI)",
+    "url": "https://www.nhlbi.nih.gov/health/venous-thromboembolism/preventing-blood-clots",
+    "originalDate": "갱신: September 20, 2022",
+    "checkedAt": "2026-12-08"
+  },
+  "lipid": {
+    "title": "Blood Cholesterol",
+    "publisher": "미국 국립심장·폐·혈액연구소(NHLBI)",
+    "url": "https://www.nhlbi.nih.gov/health/blood-cholesterol",
+    "originalDate": "갱신: April 17, 2024",
+    "checkedAt": "2026-12-08"
+  },
+  "lipidcauses": {
+    "title": "Blood Cholesterol: Causes and Risk Factors",
+    "publisher": "미국 국립심장·폐·혈액연구소(NHLBI)",
+    "url": "https://www.nhlbi.nih.gov/health/blood-cholesterol/causes",
+    "originalDate": "갱신: April 19, 2024",
+    "checkedAt": "2026-12-08"
+  },
+  "lipidsymptoms": {
+    "title": "Blood Cholesterol: Symptoms",
+    "publisher": "미국 국립심장·폐·혈액연구소(NHLBI)",
+    "url": "https://www.nhlbi.nih.gov/health/blood-cholesterol/symptoms",
+    "originalDate": "갱신: April 18, 2024",
+    "checkedAt": "2026-12-08"
+  },
+  "cold": {
+    "title": "About Common Cold",
+    "publisher": "미국 질병통제예방센터(CDC)",
+    "url": "https://www.cdc.gov/common-cold/about/index.html",
+    "originalDate": "페이지 표시일: Feb. 19, 2026",
+    "checkedAt": "2026-12-08"
+  },
+  "resp": {
+    "title": "Preventing Respiratory Illnesses",
+    "publisher": "미국 질병통제예방센터(CDC)",
+    "url": "https://www.cdc.gov/respiratory-viruses/prevention/index.html",
+    "originalDate": "페이지 표시일: Aug. 18, 2025",
+    "checkedAt": "2026-12-08"
+  },
+  "flu": {
+    "title": "Signs and Symptoms of Flu",
+    "publisher": "미국 질병통제예방센터(CDC)",
+    "url": "https://www.cdc.gov/flu/signs-symptoms/index.html",
+    "originalDate": "페이지 표시일: Aug. 26, 2024",
+    "checkedAt": "2026-12-08"
+  },
+  "fluPrevent": {
+    "title": "Preventing Seasonal Flu",
+    "publisher": "미국 질병통제예방센터(CDC)",
+    "url": "https://www.cdc.gov/flu/prevention/index.html",
+    "originalDate": "페이지 표시일: October 1, 2024",
+    "checkedAt": "2026-12-08"
+  },
+  "pneumonia": {
+    "title": "About Pneumonia",
+    "publisher": "미국 질병통제예방센터(CDC)",
+    "url": "https://www.cdc.gov/pneumonia/about/index.html",
+    "originalDate": "페이지 표시일: Feb. 25, 2026",
+    "checkedAt": "2026-12-08"
+  },
+  "asthma": {
+    "title": "Asthma",
+    "publisher": "미국 국립심장·폐·혈액연구소(NHLBI)",
+    "url": "https://www.nhlbi.nih.gov/health/asthma",
+    "originalDate": "갱신: April 17, 2024",
+    "checkedAt": "2026-12-08"
+  },
+  "asthmamanage": {
+    "title": "Managing Asthma",
+    "publisher": "미국 국립심장·폐·혈액연구소(NHLBI)",
+    "url": "https://www.nhlbi.nih.gov/health/asthma/living-with",
+    "originalDate": "갱신: April 17, 2024",
+    "checkedAt": "2026-12-08"
+  },
+  "asthmacauses": {
+    "title": "Asthma: Causes and Triggers",
+    "publisher": "미국 국립심장·폐·혈액연구소(NHLBI)",
+    "url": "https://www.nhlbi.nih.gov/health/asthma/causes",
+    "originalDate": "갱신: April 17, 2024",
+    "checkedAt": "2026-12-08"
+  },
+  "allergens": {
+    "title": "Allergens",
+    "publisher": "미국 국립환경보건연구소(NIEHS)",
+    "url": "https://www.niehs.nih.gov/health/topics/agents/allergens",
+    "originalDate": "발표·갱신일: 확인되지 않음",
+    "checkedAt": "2026-12-08"
+  },
+  "pollen": {
+    "title": "Pollen",
+    "publisher": "미국 국립환경보건연구소(NIEHS)",
+    "url": "https://www.niehs.nih.gov/health/topics/agents/allergens/pollen",
+    "originalDate": "발표·갱신일: 확인되지 않음",
+    "checkedAt": "2026-12-08"
+  },
+  "tb": {
+    "title": "Signs and Symptoms of Tuberculosis",
+    "publisher": "미국 질병통제예방센터(CDC)",
+    "url": "https://www.cdc.gov/tb/signs-symptoms/index.html",
+    "originalDate": "페이지 표시일: January 17, 2025",
+    "checkedAt": "2026-12-08"
+  },
+  "tbprevent": {
+    "title": "Preventing Tuberculosis",
+    "publisher": "미국 질병통제예방센터(CDC)",
+    "url": "https://www.cdc.gov/tb/prevention/index.html",
+    "originalDate": "페이지 표시일: Apr. 17, 2025",
+    "checkedAt": "2026-12-08"
+  },
+  "pertussis": {
+    "title": "Symptoms of Whooping Cough",
+    "publisher": "미국 질병통제예방센터(CDC)",
+    "url": "https://www.cdc.gov/pertussis/signs-symptoms/index.html",
+    "originalDate": "페이지 표시일: Dec. 2, 2025",
+    "checkedAt": "2026-12-08"
+  },
+  "pertussisvaccine": {
+    "title": "Whooping Cough Vaccine Recommendations",
+    "publisher": "미국 질병통제예방센터(CDC)",
+    "url": "https://www.cdc.gov/pertussis/vaccines/recommendations.html",
+    "originalDate": "페이지 표시일: July 29, 2026",
+    "checkedAt": "2026-12-08"
+  },
+  "kpertussis": {
+    "title": "백일해",
+    "publisher": "질병관리청 국가건강정보포털",
+    "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6676",
+    "originalDate": "갱신: 2026-04-06",
+    "checkedAt": "2026-12-08"
+  },
+  "covid": {
+    "title": "Symptoms of COVID-19",
+    "publisher": "미국 질병통제예방센터(CDC)",
+    "url": "https://www.cdc.gov/covid/signs-symptoms/index.html",
+    "originalDate": "페이지 표시일: Mar. 10, 2025",
+    "checkedAt": "2026-12-08"
+  },
+  "bronchitis": {
+    "title": "Chest Cold (Acute Bronchitis) Basics",
+    "publisher": "미국 질병통제예방센터(CDC)",
+    "url": "https://www.cdc.gov/acute-bronchitis/about/",
+    "originalDate": "페이지 표시일: July 2, 2025",
+    "checkedAt": "2026-12-08"
+  },
+  "sinus": {
+    "title": "Sinus Infection Basics",
+    "publisher": "미국 질병통제예방센터(CDC)",
+    "url": "https://www.cdc.gov/sinus-infection/about/index.html",
+    "originalDate": "페이지 표시일: Apr. 17, 2024",
+    "checkedAt": "2026-12-08"
+  },
+  "bladder": {
+    "title": "Bladder Infection in Children",
+    "publisher": "미국 국립당뇨병·소화기·콩팥질환연구소(NIDDK)",
+    "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-tract-infections-in-children/all-content",
+    "originalDate": "최종 검토: February 2025",
+    "checkedAt": "2026-12-08"
+  },
+  "pyelo": {
+    "title": "Kidney Infection (Pyelonephritis)",
+    "publisher": "미국 국립당뇨병·소화기·콩팥질환연구소(NIDDK)",
+    "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-infection-pyelonephritis/all-content",
+    "originalDate": "최종 검토: October 2024",
+    "checkedAt": "2026-12-08"
+  },
+  "stone": {
+    "title": "Kidney Stones in Children",
+    "publisher": "미국 국립당뇨병·소화기·콩팥질환연구소(NIDDK)",
+    "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones-children/all-content",
+    "originalDate": "최종 검토: May 2017",
+    "checkedAt": "2026-12-08"
+  },
+  "ckd": {
+    "title": "Kidney Disease in Children",
+    "publisher": "미국 국립당뇨병·소화기·콩팥질환연구소(NIDDK)",
+    "url": "https://www.niddk.nih.gov/health-information/kidney-disease/children",
+    "originalDate": "최종 검토: August 2022",
+    "checkedAt": "2026-12-08"
+  },
+  "kidneyprevent": {
+    "title": "Preventing Chronic Kidney Disease",
+    "publisher": "미국 국립당뇨병·소화기·콩팥질환연구소(NIDDK)",
+    "url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/prevention",
+    "originalDate": "최종 검토: October 2016",
+    "checkedAt": "2026-12-08"
+  },
+  "aki": {
+    "title": "Keeping Kidneys Safe: Smart Choices about Medicines",
+    "publisher": "미국 국립당뇨병·소화기·콩팥질환연구소(NIDDK)",
+    "url": "https://www.niddk.nih.gov/health-information/kidney-disease/keeping-kidneys-safe",
+    "originalDate": "최종 검토: June 2018",
+    "checkedAt": "2026-12-08"
+  },
+  "psgn": {
+    "title": "About Post-Streptococcal Glomerulonephritis",
+    "publisher": "미국 질병통제예방센터(CDC)",
+    "url": "https://www.cdc.gov/group-a-strep/about/post-streptococcal-glomerulonephritis.html",
+    "originalDate": "페이지 표시일: Aug. 7, 2025",
+    "checkedAt": "2026-12-08"
+  },
+  "glomerular": {
+    "title": "Glomerular Disease",
+    "publisher": "미국 국립당뇨병·소화기·콩팥질환연구소(NIDDK)",
+    "url": "https://www.niddk.nih.gov/health-information/kidney-disease/glomerular-disease",
+    "originalDate": "최종 검토: June 2022",
+    "checkedAt": "2026-12-08"
+  },
+  "psgnguide": {
+    "title": "Clinical Guidelines for Post-Streptococcal Glomerulonephritis",
+    "publisher": "미국 질병통제예방센터(CDC)",
+    "url": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/post-streptococcal-glomerulonephritis.html",
+    "originalDate": "페이지 표시일: Aug. 5, 2025",
+    "checkedAt": "2026-12-08"
+  },
+  "psgnprevent": {
+    "title": "Preventing Group A Strep Infection",
+    "publisher": "미국 질병통제예방센터(CDC)",
+    "url": "https://www.cdc.gov/group-a-strep/prevention/",
+    "originalDate": "페이지 표시일: Jan. 12, 2026",
+    "checkedAt": "2026-12-08"
+  },
+  "nephrotic": {
+    "title": "Nephrotic Syndrome in Children",
+    "publisher": "미국 국립당뇨병·소화기·콩팥질환연구소(NIDDK)",
+    "url": "https://www.niddk.nih.gov/health-information/kidney-disease/children/nephrotic-syndrome-children",
+    "originalDate": "최종 검토: October 2021",
+    "checkedAt": "2026-12-08"
+  },
+  "bedwetting": {
+    "title": "Bladder Control Problems & Bedwetting in Children",
+    "publisher": "미국 국립당뇨병·소화기·콩팥질환연구소(NIDDK)",
+    "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems-bedwetting-children/all-content",
+    "originalDate": "최종 검토: September 2017",
+    "checkedAt": "2026-12-08"
+  },
+  "vur": {
+    "title": "Vesicoureteral Reflux",
+    "publisher": "미국 국립당뇨병·소화기·콩팥질환연구소(NIDDK)",
+    "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/hydronephrosis-newborns/vesicoureteral-reflux",
+    "originalDate": "최종 검토: June 2018",
+    "checkedAt": "2026-12-08"
+  },
+  "hydro": {
+    "title": "Hydronephrosis in Newborns",
+    "publisher": "미국 국립당뇨병·소화기·콩팥질환연구소(NIDDK)",
+    "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/hydronephrosis-newborns",
+    "originalDate": "최종 검토: October 2019",
+    "checkedAt": "2026-12-08"
+  }
+}
